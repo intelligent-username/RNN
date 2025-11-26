@@ -1,0 +1,38 @@
+# Compiled object files
+*.o
+*.obj
+
+# Compiled dynamic libraries
+*.so
+*.dll
+*.dylib
+
+# Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# CMake
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+/build/
+build*/
+cmake-build-*/
+
+# Ninja
+*.ninja
+.ninja_deps
+.ninja_log
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Linux
+*~
